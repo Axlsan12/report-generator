@@ -1,0 +1,3 @@
+Wednesday
+- Integration of results into Profit & Loss (P&L) templates by business unit.
+- Development of a "Bridge" analysis, breaking down variances by volume, mix, price, losses, and one-off items.

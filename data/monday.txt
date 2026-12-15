@@ -1,0 +1,3 @@
+Monday
+- Cleansing and cross-referencing of transactions pending invoicing using a Python script.
+- Calculation of net sales (Invoicing + Accruals - Reversals) and reconciliation against Budget and Forecast.

@@ -1,0 +1,3 @@
+Tuesday
+- Extraction and review of operating expenses (OPEX), personnel expenses (PEX), and direct costs by vendor.
+- Analysis of budget variances and identification of period-end expense accruals.
